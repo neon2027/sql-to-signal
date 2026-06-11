@@ -1,5 +1,7 @@
 # sql-to-signal
 
+UNDER-DEVELOPMENT
+
 Call `->toSignal()` on any Eloquent or Query Builder chain and get back a reactive `Signal` object — ready to wire into Livewire 3/4 components and Alpine.js without any boilerplate.
 
 ```php
